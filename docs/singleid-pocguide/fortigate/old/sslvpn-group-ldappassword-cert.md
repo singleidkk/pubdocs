@@ -2,6 +2,11 @@
 <h1 id="block-faa217c5-800c-484d-8e63-c1d68b88e1a2">目的</h1>
 <!-- /wp:heading -->
 
+文書更新日:2026-12-13
+
+!!! info "クラウドLDAPの提供終了"
+    2026年12月14日以降の新規契約には、クラウドLDAPは含まれません。既存契約の提供範囲に含まれる場合は、2027年3月31日までご利用いただけます。詳しくは[クラウドLDAPの提供終了のお知らせ](../../../singleid-notifications/notices/2026-12-14-cloud-ldap-discontinuation.md)をご覧ください。
+
 <!-- wp:paragraph -->
 <p id="block-52612b0f-ad31-4374-aa7a-a4bdac9dd73b">FortiGateのリモートアクセスVPN（SSLVPN）について、以下の要件を満たすために、SingleIDを利用します。</p>
 <!-- /wp:paragraph -->
