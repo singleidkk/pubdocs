@@ -1,4 +1,7 @@
 # NextCloudのアプリ連携
+
+文書更新日:2026-12-17
+
 ## NextCloudのバージョン
 
 | **NextCloud** | **SSOとSAML認証 プラグイン** |
@@ -67,9 +70,12 @@
     | **SPがSLO要求を送信するIdPのURL** | SingleIDのIdPエンドポイントメタデータのファイルを開きます。<br>`<md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location=`　から始まる行のURLを入力します。<br><br>（例：`https://auth-02-0001.poc.singleid.jp/auth/realms/90000013/protocol/saml`） |
     | **IdPの公開鍵X.509証明書** | SingleIDのIdPエンドポイントメタデータのファイルを開きます。<br>`<ds:X509Certificate>`タグ内のMIIで始まる文字列（例：`MIICnzCCAYcCBgF/zubcKTANBgkqhkiG9w0BAQsFADATMREwDw……..`）をコピーして、入力します。 |
     | **属性のマッピング** ||
-    | **表示名にマップする属性** | fullname |
+    | **表示名にマップする属性** | `firstName lastName`（半角スペース区切り） |
     | **電子メールアドレスにマップする属性** | email |
     | **ユーザグループにマップする属性** | member |
+
+    !!! warning "fullnameを設定している場合"
+        **表示名にマップする属性**に `fullname` を設定している場合、姓（英字、`lastName`）のみが表示されます。名と姓の両方を英字で表示するには、`firstName lastName` に変更してください。
 
 ## プロビジョニング
 NextCloudは、SAMLのJITプロビジョニングに対応しています。上記設定により、NextCloudへユーザが自動的に作成されます。その際、SingleIDのグループ情報もプロビジョニングされます。

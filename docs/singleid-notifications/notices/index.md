@@ -6,6 +6,7 @@ SingleIDサービスに関するお知らせを掲載します。
 
 | 掲載日 | お知らせ |
 | :--- | :--- |
+| 2026年12月17日 | [Nextcloud連携における表示名の仕様変更のお知らせ](./2026-12-17-nextcloud-display-name.md) |
 | 2026年12月17日 | [クラウドRADIUSにおけるEAP-TTLS-PAPの提供終了のお知らせ](./2026-12-17-eap-ttls-pap-discontinuation.md) |
 | 2026年12月14日 | [クラウドLDAPの提供終了のお知らせ](./2026-12-14-cloud-ldap-discontinuation.md) |
 | 2026年12月6日 | [SingleIDの耐量子暗号（PQC）への対応について](./2026-12-06-post-quantum-cryptography.md) |
