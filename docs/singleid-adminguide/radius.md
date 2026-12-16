@@ -1,5 +1,5 @@
 # RADIUS
-文書更新日:2026-08-26
+文書更新日:2026-12-17
 
 **SingleID 管理者ポータル＞認証＞RADIUS**画面では、RADIUSに関する操作を行うことができます。
 
@@ -10,14 +10,12 @@
 * CHAP
 * MSCHAPv2
 * EAP-TLS
-* EAP-TTLS-PAP
 * PEAP(MSCHAPv2)
 * MAC Authentication Bypass（認証スイッチ向け）
 
-ワンタイムパスワード認証を行う場合には、以下の認証方式のみサポートします。
+ワンタイムパスワード認証でサポートする認証方式はPAPのみです。
 
-* PAP
-* EAP-TTLS-PAP
+EAP-TTLS-PAPは[提供を終了](../singleid-notifications/notices/2026-12-17-eap-ttls-pap-discontinuation.md)しました。
 
 ## 証明書失効（CRL）の反映タイミング
 クラウドRADIUSが参照する証明書失効リスト（CRL）は**毎時更新**されるため、証明書の失効が認証へ反映されるまで最大で1時間かかります。

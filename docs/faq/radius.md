@@ -1,4 +1,7 @@
 # クラウドRADIUS（RADIUS-as-a-Service）
+
+文書更新日:2026-12-17
+
 ## クラウドRADIUSで認証可能なネットワーク機器は何ですか？
 RADIUSをサポートしているネットワーク機器であれば、認証可能です。
 
@@ -41,13 +44,11 @@ RADIUSをサポートしているネットワーク機器であれば、認証�
 * CHAP
 * MSCHAP
 * EAP-TLS
-* EAP-TTLS-PAP
 * PEAP-MSCHAPv2
 
-ただし、ワンタイムパスワード認証の場合は、以下となります。
+ワンタイムパスワード認証でサポートする認証方式はPAPのみです。
 
-* PAP
-* EAP-TTLS-PAP
+EAP-TTLS-PAPは[提供を終了](../singleid-notifications/notices/2026-12-17-eap-ttls-pap-discontinuation.md)しました。
 
 ## RADIUSアカウンティングをサポートしていますか？
 
